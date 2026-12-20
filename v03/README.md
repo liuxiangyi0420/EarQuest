@@ -1,4 +1,3 @@
-# EarQuest V0.3 · 绘本优化版
-将 v03 文件夹内文件覆盖 GitHub 仓库现有 v03/，保留 audio/。也可先将文件夹改名 v03-test 独立测试。访问 /EarQuest/v03/。界面版本仍为 V0.3，内部缓存版本 art2。旧记录使用 earquest-v2。
-默认自由探索，设置可切换循序学习。唱名题包含调性参照、补全、顺序辨认；距离按半音分组；答案解析按需查看。保留原有音源及授权文件。建议通过 HTTP 服务或 GitHub Pages 测试，不要直接双击 HTML 测试音频。
-当前为优化测试构建：原创 SVG 插画近似钢笔淡彩，六章独立配色尚未完成独立场景插画；防重复为单轮尽力去重；未完成跨轮题库统计、完整分阶段教学及真机测试。
+# EarQuest V0.3 — release6 候选版
+将 v03 目录完整上传到 GitHub Pages；建议先命名 v03-release 测试，再覆盖正式 v03。显示版本仍为 V0.3。保留 earquest-v2 本地存储键；同源不同路径共享记录，测试可能改变正式进度。先备份记录（浏览器开发者工具 localStorage）。
+测试：node verify.cjs；python audio_check.py（需 ffmpeg、numpy、scipy）；启动本地 HTTP 服务端口8765 后 python browser_check.py（需 playwright、Chromium）。浏览器测试在当前环境被策略阻止。音频检测为预期频率附近的自相关估计，不是完整播放链验证。未完成教材逐章审查、iPhone 真机及完整视觉动画验收。不可视为正式验收完成。
