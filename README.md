@@ -1,14 +1,3 @@
-# EarQuest 听音进阶 V0.1
-中文、无依赖的 PWA 练耳应用。首批20关，每关随机5题，答对4题解锁下一关。音级题先播放主三和弦的分解音及主音，再播放目标音。首调音级训练不是绝对音高训练。
-
-## 本地运行
-在项目目录运行 `python3 -m http.server 8000`，浏览器访问 http://localhost:8000 。无需 npm。直接打开 index.html 可体验基础功能，但离线缓存需要 HTTP localhost 或 HTTPS。
-
-## GitHub 发布
-创建公开仓库 EarQuest，将本目录全部文件（包括隐藏的 .github 目录）提交到 main 分支。仓库 Settings → Pages → Build and deployment → Source 选择 GitHub Actions。在 Actions 中运行 Deploy EarQuest（如尚未自动运行）。成功后使用 Pages 显示的实际地址。
-
-## iPhone 安装
-Safari 打开部署后的 HTTPS 地址，点击分享 → 添加到主屏幕（若显示作为网页 App 打开，请开启）。首次联网加载并等待缓存安装后可离线练习。音频需用户主动点击播放。学习记录本地保存，清除网站数据可能导致丢失。
-
-## 当前范围及限制
-20个基础关卡、随机题、XP、星级、关卡级错误计数、钢琴白键及吉他前五品参考。后六章仅为规划。使用三角波合成音，不是真实乐器采样。无账号、云同步、打卡、间隔复习或录音识别。课程为原创初步规划，尚未与具体教材逐课核对。尚未进行 iPhone 真机验证。修改静态资源后请更新 sw.js 中的缓存版本。
+# EarQuest V0.3 — release6 候选版
+将 v03 目录完整上传到 GitHub Pages；建议先命名 v03-release 测试，再覆盖正式 v03。显示版本仍为 V0.3。保留 earquest-v2 本地存储键；同源不同路径共享记录，测试可能改变正式进度。先备份记录（浏览器开发者工具 localStorage）。
+测试：node verify.cjs；python audio_check.py（需 ffmpeg、numpy、scipy）；启动本地 HTTP 服务端口8765 后 python browser_check.py（需 playwright、Chromium）。浏览器测试在当前环境被策略阻止。音频检测为预期频率附近的自相关估计，不是完整播放链验证。未完成教材逐章审查、iPhone 真机及完整视觉动画验收。不可视为正式验收完成。
